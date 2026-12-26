@@ -6,6 +6,7 @@
 
 | 日期 | 版本 | 归档文件 | 页数 | SHA-256 |
 |---|---:|---|---:|---|
+| 2026-12-26 | v1 | [Weekly_Long_Read_2026-12-26.pdf](2026/Weekly_Long_Read_2026-12-26.pdf) | 8 | `3629a7d41d037ce37d50d1b4ab0c43aa382917bcb88561c5c576048e20bde82b` |
 | 2026-12-19 | v1 | [Weekly_Long_Read_2026-12-19.pdf](2026/Weekly_Long_Read_2026-12-19.pdf) | 14 | `c7364ced5e5182716e90fe34402ef8f9769771e8460b752dd1c13949ed24b232` |
 | 2026-12-12 | v1 | [Weekly_Long_Read_2026-12-12.pdf](2026/Weekly_Long_Read_2026-12-12.pdf) | 13 | `08411457535f04ffd7f3d4392484fa88affb92f4a8def8943b6b702fafb4bf1b` |
 | 2026-12-05 | v1 | [Weekly_Long_Read_2026-12-05.pdf](2026/Weekly_Long_Read_2026-12-05.pdf) | 13 | `66696fcf3cfa74d78d91f5d8f3b2d58f461151762128ac73259b12e13e533e09` |
@@ -20,7 +21,7 @@
 
 ## 最新一期
 
-- [latest.pdf](latest.pdf) 与 2026-12-19 v1 归档文件逐字节一致。
+- [latest.pdf](latest.pdf) 与 2026-12-26 v1 归档文件逐字节一致。
 - 2026-10-03、2026-10-10 两期目前尚未归档到本分支。
 
 ## 归档说明
